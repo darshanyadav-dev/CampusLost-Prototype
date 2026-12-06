@@ -297,16 +297,35 @@ Use the administrator account to access the administrative functionality.
 
 ## Application Workflow
 
-1. A student registers for an account.
-2. The student logs into the application.
-3. The student publishes a lost-item or found-item listing.
-4. Other users browse available listings.
-5. A user identifies an item they believe belongs to them.
-6. The user submits an ownership claim with identifying details.
-7. The listing owner reviews the submitted claim.
-8. The item can be returned to its rightful owner.
+The following workflow illustrates how students interact with CampusLost, from reporting lost or found belongings to submitting ownership claims and recovering items.
 
----
+```mermaid
+flowchart TD
+    A([Start]) --> B[Student Registration]
+    B --> C[User Login]
+    C --> D[Access CampusLost Portal]
+
+    D --> E{Choose Action}
+
+    E -->|Report an Item| F[Create Lost / Found Listing]
+    F --> G[Add Item Details and Photograph]
+    G --> H[Publish Listing]
+
+    E -->|Find an Item| I[Browse Available Listings]
+    H --> I
+
+    I --> J[View Item Details]
+    J --> K[Identify Potentially Owned Item]
+    K --> L[Submit Ownership Claim]
+
+    L --> M[Listing Owner Reviews Claim]
+    M --> N[Ownership Verification]
+    N --> O[Item Returned to Rightful Owner]
+
+    O --> P([Process Completed])
+```
+
+The workflow represents the complete journey of a lost or found item through the platform, highlighting the interaction between students, item listings, and ownership claim management.
 
 ## Core Concepts Demonstrated
 
